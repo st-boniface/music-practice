@@ -2,6 +2,8 @@
 
 A local-first practice notebook for musicians.
 
+![Music Practice in the browser](docs/preview.jpg)
+
 ## MVP contract
 
 - Record instrument, piece/exercise, focus, notes, and practice duration.
@@ -16,8 +18,10 @@ A local-first practice notebook for musicians.
 
 This app owns practice sessions and practice recordings. It does not yet own instrument inventory, sheet music, tuning analysis, or repertoire metadata; those requirements should emerge from use rather than be designed in advance.
 
-## Local checks
+## Development
 
 ```sh
-bun run verify
+bun install
+bun run start   # Expo development server
+bun run verify  # tests, type check and web build
 ```
